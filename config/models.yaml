@@ -1,0 +1,25 @@
+models:
+  qwen:
+    family: Qwen
+    model: qwen3:1.7b
+    provider: ollama
+    size: 1.7b
+    quantisation: provider-default
+    timeout_seconds: 300
+    params: {temperature: 0.2, top_p: 0.9, max_tokens: 512, seed: 42, think: false}
+  deepseek:
+    family: DeepSeek
+    model: deepseek-r1:1.5b
+    provider: ollama
+    size: 1.5b
+    quantisation: provider-default
+    timeout_seconds: 300
+    params: {temperature: 0.2, top_p: 0.9, max_tokens: 512, seed: 42, think: false}
+  gpt_oss:
+    family: openai/gpt-oss
+    model: gpt-oss:20b
+    provider: ollama
+    size: 20b
+    quantisation: provider-default
+    timeout_seconds: 300
+    params: {temperature: 0.2, top_p: 0.9, max_tokens: 512, seed: 42, think: false}

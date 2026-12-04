@@ -1,0 +1,9 @@
+.venv/
+.venv-local/
+__pycache__/
+*.pyc
+.env
+results/*.json
+eval/results/
+.pytest_cache/
+.ipynb_checkpoints/
